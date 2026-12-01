@@ -1,0 +1,20 @@
+{
+  "name": "googleapiclient",
+  "package": "google-api-python-client",
+  "version": "1.0.0",
+  "title": "مكتبة googleapiclient — واجهات جوجل للغة APL",
+  "description": "واجهات جوجل. كلمات عربية للغة APL تلف حزمة googleapiclient.",
+  "entry": "googleapiclient_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "google-api-python-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "googleapiclient"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-googleapiclient"
+}
