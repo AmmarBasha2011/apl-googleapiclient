@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة googleapiclient للغة APL
 
 واجهات جوجل. كلمات عربية للغة APL تلف حزمة Python الحقيقية `googleapiclient`.
